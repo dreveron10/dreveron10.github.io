@@ -118,6 +118,9 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
 .photo.real{background:none}
 .photo.real img,.photo.real video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;padding:0}
 .p-gallery.clip{max-width:860px}
+.status{margin-top:10px;font-size:15px;line-height:1.5;color:var(--fg);max-width:60ch}
+.status i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#C98A1E;margin-right:8px;vertical-align:.12em}
+.status span{color:var(--muted);margin-right:6px}
 .p-gallery.pair{grid-template-columns:1fr 1fr}
 .p-gallery.pair+.cap{margin-top:14px}
 @media (max-width:760px){.p-gallery.pair{grid-template-columns:1fr}}
@@ -270,18 +273,16 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
       <div class="p-head">
         <div>
           <h2>ZAFIRO I</h2>
-          <p class="when">Level 1 certification rocket · Designed and built 2026, flying late 2026</p>
+          <p class="when">Level 1 certification rocket · 2026</p>
+          <p class="status"><i aria-hidden="true"></i><span>Status</span> Painted. Final assembly and ground tests next, then the L1 flight, targeted for late Nov to early Dec 2026.</p>
         </div>
         <p class="one">2.68 inch Blue Tube airframe, AeroTech I218R, about 3,100 ft apogee.</p>
       </div>
       <div class="photo hero fit"><img src="images/zafiro-side.png" width="1800" height="447" alt="Side render of ZAFIRO I: navy airframe with the ZAFIRO livery and a silver nose cone"></div>
-      <p class="cap">ZAFIRO I in Fusion 360. 2.68 inch Blue Tube, navy with a silver nose.</p>
+      <p class="cap">ZAFIRO I in Fusion 360.</p>
       <div class="p-body">
         <div class="p-text">
-          <p>ZAFIRO I is the rocket I'm flying for my Level 1 high power certification. Blue Tube airframe, 38 mm motor mount, an AeroTech I218R, 1,650 grams on the pad and about 3,100 feet of apogee. Recovery is single deploy: a Featherweight Blue Raven fires the ejection charge at apogee; the motor's 14 s delay charge backs it up 2.4 s later (14 s after burnout). Almost everything that isn't the tube is printed PETG, from the fin can rings to the two-piece nose to the AV bulkhead with its charge well built in. The fins are 6 mm birch.</p>
-          <p>Most of the design decisions were about parts count and about what I could prove. Two printed parts replace the plywood centering rings: an aft ring with glue grooves and a forward cap that doubles as the motor bulkhead and carries the aft eyebolt on a captive nylock. The nose is two halves bonded on a lip, with #8-32 nuts embedded during a print pause so the bay rods thread straight into it. Two nylon shear pins hold the nose at 1.9 times the ejection load, enough to stay closed under drag and let go when the charge fires.</p>
-          <p>OpenRocket gives 2.05 calibers on the pad and 122 ft/s off a 6 foot rail. Six Fluent cases put the center of pressure 1.3 to 2.2 inches further aft than Barrowman, so the margin is better than it looks, but they also put drag at Cd 0.75 instead of 0.51, which would bring apogee down to about 2,640 feet. An Explicit Dynamics landing at 4.9 m/s, tail first, showed the leading fin root reaching 129 MPa on concrete, about twice what birch plywood takes, and 79 MPa on sand. Making the fin stiffer doesn't solve this, because on hard ground the fin is the softest part of the impact. The plan is to land on grass and lay good quarter inch fillets.</p>
-          <p>What I know I haven't proven yet: the forward cap and nose boss geometry wouldn't mesh, so those are hand calculations for now, 2.5x and 8x. A washer I modeled into the cap pocket turned out to be impossible to install, which I caught on October 30, so the nylock now bears directly on the plate and gets an epoxy bed and a 100 to 150 lbf pull test before the cap is glued. That pull test, a nose drop test and a ground test of the 1.0 gram charge all happen before it flies.</p>
+          <p>ZAFIRO I is my own design for my Level 1 certification: a 2.68 inch Blue Tube rocket on an AeroTech I218R, with a printed PETG fin can, nose and bulkhead and 6 mm birch fins. I checked it in OpenRocket for flight, in six Fluent CFD cases for stability and drag, and in Explicit Dynamics for landing loads.</p>
         </div>
         <div class="facts">
           <div><span>Airframe</span><b>2.68 in Blue Tube, 38 mm mount</b></div>
@@ -296,37 +297,37 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
       </div>
       <div class="viewer">
         <model-viewer id="zafiro3d" alt="Interactive 3D model of ZAFIRO I" camera-controls auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" shadow-intensity="0.6" exposure="1.05" camera-orbit="35deg 78deg 2.4m" min-camera-orbit="auto auto 1.2m" max-camera-orbit="auto auto 4m" interaction-prompt="none" loading="lazy" poster="images/zafiro-side.png"></model-viewer>
-        <p class="cap"><span>The exterior model, exported from Fusion 360. Drag to turn it, scroll to zoom.</span><span>28,800 triangles, 1.5 MB</span></p>
+        <p class="cap"><span>Drag to turn, scroll to zoom.</span></p>
       </div>
       <div class="p-gallery flip">
-        <div><div class="photo tall fit"><img src="images/zafiro-recovery-train.png" width="309" height="1125" loading="lazy" decoding="async" alt="Render of the recovery train: parachute in its deployment bag, Nomex protector, swivel and quick links"></div><p class="cap">The recovery train: chute in its bag, Nomex, swivel and quick links.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:1600/935"><picture><source srcset="images/zafiro-impact-concrete-peak.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-impact-concrete-peak-light.png" width="1600" height="935" loading="lazy" decoding="async" alt="Explicit Dynamics stress in the fin can at the peak of a concrete landing, red at the leading fin root"></picture></div><p class="cap">Equivalent stress in the fin can during a 4.9 m/s landing on concrete. The leading fin root exceeds the plywood bending strength (70 MPa, red) from about 1.5 to 4 ms, peaking at 129 MPa at 2.3 ms. Expect a cracked fin root or popped fillet on a hard-surface landing, not tube damage. Color scale capped at 70 MPa, the birch plywood bending strength. Red means above strength.</p></div>
+        <div><div class="photo tall fit"><img src="images/zafiro-recovery-train.png" width="309" height="1125" loading="lazy" decoding="async" alt="Render of the recovery train: parachute in its deployment bag, Nomex protector, swivel and quick links"></div><p class="cap">Recovery train: chute, Nomex, swivel and quick links.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1600/935"><picture><source srcset="images/zafiro-impact-concrete-peak.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-impact-concrete-peak-light.png" width="1600" height="935" loading="lazy" decoding="async" alt="Explicit Dynamics stress in the fin can at the peak of a concrete landing, red at the leading fin root"></picture></div><p class="cap">Tail-first landing on concrete at 4.9 m/s: 129 MPa at the fin root, above the 70 MPa birch limit (red).</p></div>
       </div>
       <div class="p-gallery flip">
-        <div><div class="photo tall fit"><img src="images/zafiro-sled.png" width="350" height="1135" loading="lazy" decoding="async" alt="Render of the printed avionics sled with the Blue Raven, battery, GPS antenna and bulkhead"></div><p class="cap">The printed AV sled: Blue Raven, battery, GPS and the bulkhead with its charge well.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:1600/937"><picture><source srcset="images/zafiro-impact-sand-peak.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-impact-sand-peak-light.png" width="1600" height="937" loading="lazy" decoding="async" alt="Explicit Dynamics stress in the fin can at the peak of a sand landing, on the same 70 MPa scale"></picture></div><p class="cap">Same landing on sand (Ansys SAND material, 100 mm bed). The root spikes to 79 MPa at 1.7 ms and is below 54 MPa by 2.5 ms. Marginal; survival likely, and the real 1/4 in fillets add margin.</p></div>
+        <div><div class="photo tall fit"><img src="images/zafiro-sled.png" width="350" height="1135" loading="lazy" decoding="async" alt="Render of the printed avionics sled with the Blue Raven, battery, GPS antenna and bulkhead"></div><p class="cap">Printed AV sled: Blue Raven, battery and GPS.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1600/937"><picture><source srcset="images/zafiro-impact-sand-peak.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-impact-sand-peak-light.png" width="1600" height="937" loading="lazy" decoding="async" alt="Explicit Dynamics stress in the fin can at the peak of a sand landing, on the same 70 MPa scale"></picture></div><p class="cap">Same landing on sand: 79 MPa peak. Marginal, likely survives.</p></div>
       </div>
       <div class="p-gallery one">
-        <div><div class="photo fit" style="aspect-ratio:1600/632"><picture><source srcset="images/zafiro-bulkhead-snatch.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-bulkhead-snatch-light.png" width="1600" height="632" loading="lazy" decoding="async" alt="Static structural von Mises stress on both faces of the printed AV bulkhead under a 260 lbf snatch load"></picture></div><p class="cap">AV bulkhead under a 260 lbf snatch load: 17.5 MPa, about 2.9x on PETG.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1600/632"><picture><source srcset="images/zafiro-bulkhead-snatch.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-bulkhead-snatch-light.png" width="1600" height="632" loading="lazy" decoding="async" alt="Static structural von Mises stress on both faces of the printed AV bulkhead under a 260 lbf snatch load"></picture></div><p class="cap">AV bulkhead at a 260 lbf snatch load: 17.5 MPa, 2.9x on PETG.</p></div>
       </div>
       <div class="p-gallery one">
-        <div><div class="photo fit" style="aspect-ratio:1600/572"><picture><source srcset="images/zafiro-cfd-streamlines-8deg.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-cfd-streamlines-8deg-light.png" width="1600" height="572" loading="lazy" decoding="async" alt="CFD streamlines around ZAFIRO I at 8 degrees angle of attack, colored by velocity"></picture></div><p class="cap">Ansys Fluent, Mach 0.3 at 8 degrees angle of attack. Streamlines colored by velocity.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1600/572"><picture><source srcset="images/zafiro-cfd-streamlines-8deg.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-cfd-streamlines-8deg-light.png" width="1600" height="572" loading="lazy" decoding="async" alt="CFD streamlines around ZAFIRO I at 8 degrees angle of attack, colored by velocity"></picture></div><p class="cap">Fluent streamlines at Mach 0.3, 8° angle of attack.</p></div>
       </div>
       <div class="p-gallery one">
-        <div><div class="photo fit" style="aspect-ratio:1600/577"><picture><source srcset="images/zafiro-cfd-surface-cp-8deg.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-cfd-surface-cp-8deg-light.png" width="1600" height="577" loading="lazy" decoding="async" alt="CFD surface pressure coefficient on ZAFIRO I at 8 degrees angle of attack"></picture></div><p class="cap">Surface pressure at 8 degrees. The fins carry the load that moves the center of pressure aft.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1600/577"><picture><source srcset="images/zafiro-cfd-surface-cp-8deg.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-cfd-surface-cp-8deg-light.png" width="1600" height="577" loading="lazy" decoding="async" alt="CFD surface pressure coefficient on ZAFIRO I at 8 degrees angle of attack"></picture></div><p class="cap">Surface pressure at 8°. The fins move the center of pressure aft.</p></div>
       </div>
       <p class="sub-h">Flight simulation</p>
       <figure class="chart-fig">
         <div class="chart" id="ch-ascent" role="img" aria-label="OpenRocket ascent: altitude peaks at 3,122 ft at 13.1 s, vertical speed peaks at 578 ft/s, acceleration peaks at 16.9 g"></div>
-        <p class="cap">OpenRocket, AeroTech I218R in 5 mph wind. Rail exit at 0.27 s and 122 ft/s, burnout at 1.5 s, apogee 3,122 ft at 13.1 s. Dashed lines mark burnout, apogee and the motor backup at 15.5 s.</p>
+        <p class="cap">OpenRocket flight in 5 mph wind. Dashed lines: burnout, apogee, motor backup.</p>
       </figure>
       <div class="p-gallery pair">
-        <figure class="chart-fig"><div class="chart" id="ch-wind-stab" role="img" aria-label="Rail exit stability falls from 2.12 cal in calm air to 1.10 cal at 20 mph wind"></div><p class="cap">Stability off the rail stays above 1 cal up to 20 mph. Mean of 10 gust seeds per wind speed.</p></figure>
-        <figure class="chart-fig"><div class="chart" id="ch-wind-drift" role="img" aria-label="Landing distance grows from 3 ft in calm air to 5,045 ft at 20 mph wind"></div><p class="cap">Drift under the 30 in chute sets the wind limit: 1,269 ft at 5 mph, 5,045 ft at 20 mph.</p></figure>
+        <figure class="chart-fig"><div class="chart" id="ch-wind-stab" role="img" aria-label="Rail exit stability falls from 2.12 cal in calm air to 1.10 cal at 20 mph wind"></div><p class="cap">Off-rail stability stays above 1 cal up to 20 mph.</p></figure>
+        <figure class="chart-fig"><div class="chart" id="ch-wind-drift" role="img" aria-label="Landing distance grows from 3 ft in calm air to 5,045 ft at 20 mph wind"></div><p class="cap">Drift: 1,269 ft at 5 mph, 5,045 ft at 20 mph.</p></figure>
       </div>
       <figure class="chart-fig">
         <div class="chart" id="ch-orcfd" role="img" aria-label="Stability margin at Mach 0.3: OpenRocket 2.05 to 1.41 cal from 0 to 8 degrees, Fluent CFD 2.36 to 2.22 cal from 2 to 8 degrees"></div>
-        <p class="cap">Stability margin at Mach 0.3. Fluent puts the center of pressure 1.3 to 2.2 in further aft than Barrowman, so OpenRocket is the conservative design number.</p>
+        <p class="cap">CFD puts the center of pressure further aft, so OpenRocket is the conservative number.</p>
       </figure>
       <p class="sub-h">Build</p>
       <div class="p-gallery four">
@@ -336,7 +337,7 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-primer.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="The assembled rocket standing in gray primer against a white wall"></div><p class="cap">In primer, before the navy and silver.</p></div>
       </div>
       <div class="p-gallery one clip">
-        <div><div class="photo real" style="aspect-ratio:16/9"><video src="images/zafiro-nose-separation.mp4" poster="images/zafiro-nose-separation-still.jpg" width="960" height="540" autoplay muted loop playsinline preload="metadata" aria-label="Ground test: the ejection charge fires and pushes the nose cone off the airframe"></video></div><p class="cap">Nose cone separation test: the ejection charge fires and pushes the nose off the airframe.</p></div>
+        <div><div class="photo real" style="aspect-ratio:16/9"><video src="images/zafiro-nose-separation.mp4" poster="images/zafiro-nose-separation-still.jpg" width="960" height="540" autoplay muted loop playsinline preload="metadata" aria-label="Ground test: the ejection charge fires and pushes the nose cone off the airframe"></video></div><p class="cap">Nose cone separation test.</p></div>
       </div>
       <div class="p-gallery three pending">
         <div><div class="photo wide" role="img" aria-label="Photo placeholder"></div><p class="cap">Printing the fin can parts. Photo coming.</p></div>
@@ -356,28 +357,25 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         <div>
           <h2>Draco Recovery</h2>
           <p class="when">NASA Student Launch · Recovery co-lead, 2026-27</p>
+          <p class="status"><i aria-hidden="true"></i><span>Status</span> PDR submitted Oct 29. Subscale flight Dec 11, CDR due Jan 7.</p>
         </div>
         <p class="one">Dual-deploy recovery for the 2026-27 vehicle, with independent primary and backup altimeters.</p>
       </div>
       <div class="photo fit" style="aspect-ratio:1400/1264;max-width:880px"><img src="images/draco-bay-faces.png" width="1400" height="1264" loading="lazy" decoding="async" alt="PDR render of the recovery bay sled from both faces, a Blue Raven 1 on one face and a Silicdyne Fluctus 2 on the other, between aluminum bulkheads with red eyebolts"></div>
-      <p class="cap">The recovery bay from both faces, as shown at PDR. Blue Raven 1 on one face, Fluctus 2 on the other, each with its own battery, its own side of the arming switch and its own charges.</p>
+      <p class="cap">Recovery bay at PDR: Blue Raven 1 on one face, Fluctus 2 on the other, fully independent.</p>
       <div class="p-body">
         <div class="p-text">
-          <p>Draco is an 80 person team that competes in NASA's Student Launch each year. I joined Recovery in August 2025 and now co-lead it with a team of eight.</p>
-          <p>This season's vehicle is 80.7 inches long and flies to about 5,440 feet on an L1256WS. I worked out the main parachute's opening force with a finite-mass method, which gave 1,068 lbf, and set the design load at twice that. The shock cord, quick links and eyebolts all had to clear 2,136 lbf, and I checked the aluminum bulkheads against the same load with a plate FEA written in Python. The peak is 257 MPa at the eyebolt hole, under the 276 MPa yield of 6061-T6.</p>
-          <p>This season the team moved from CO2 to black powder after scoring the options in a decision matrix. I sized the charges from re-measured compartment volumes at 15 psi. The two altimeters have their own batteries, their own side of the arming switch and their own charges, so one failure can't take out both. I modeled the black powder version of the bay in Fusion 360 and wrote the Recovery section of our PDR.</p>
-          <p>Last season I helped design the recovery system that flew four times and came back with full data every time, and I ran the parachute drag studies that set our descent rate. My recovery PCB revision flew on the 2026 competition flight, where the team placed 11th of 32.</p>
+          <p>I joined Draco's Recovery team in August 2025 and now co-lead it: eight people on an 80 person NASA Student Launch team. For the 2026-27 rocket I calculated the main parachute's opening force (1,068 lbf), set a 2,136 lbf design load, checked the aluminum bulkheads with a Python FEA, sized the black powder charges and modeled the bay in Fusion 360.</p>
+          <p>Last season my recovery PCB flew on the competition flight, where we placed 11th of 32.</p>
         </div>
         <div class="facts">
           <div><span>Vehicle</span><b>80.7 in long, 5.54 in Blue Tube 2.0, AeroTech L1256WS, about 5,440 ft</b></div>
           <div><span>Deployment</span><b>Drogue at apogee + 1 s, main at 600 ft AGL</b></div>
           <div><span>Parachutes</span><b>15 in drogue, 96 in Iris Ultra Compact main, lands at about 15.6 ft/s</b></div>
-          <div><span>Recovery bay</span><b>11.77 in coupler, 5.385 in OD, 1 in switch band</b></div>
           <div><span>Altimeters</span><b>Featherweight Blue Raven 1, Silicdyne Fluctus 2 backup with GPS</b></div>
           <div><span>Ejection</span><b>4F black powder, sized at 15 psi; backups 25% larger, at apogee + 2 s and 550 ft</b></div>
           <div><span>Opening load</span><b>1,068 lbf, 2,136 lbf design load</b></div>
           <div><span>Bulkheads</span><b>0.375 in 6061-T6, 257 MPa peak vs 276 MPa yield at design load</b></div>
-          <div><span>Next</span><b>Subscale flight Dec 11, 2026; CDR Jan 7, 2027</b></div>
           <div><span>2025-26</span><b>4 flights, 4 recoveries, 11th of 32</b></div>
         </div>
       </div>
@@ -386,12 +384,12 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         <div><div class="photo tall" role="img" aria-label="Photo placeholder"></div><p class="cap">Under canopy. Photo coming.</p></div>
       </div>
       <div class="p-gallery flip">
-        <div><div class="photo fit lim" style="aspect-ratio:700/1442;max-height:640px"><img src="images/draco-bay-iso.png" width="700" height="1442" loading="lazy" decoding="async" alt="Render of the assembled recovery bay from above, aluminum bulkhead with a forged eyebolt and threaded rods"></div><p class="cap">The assembled bay: two aluminum bulkheads on 1/4-20 threaded rods, a 1/2-13 forged eyebolt on each end.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:1000/854"><picture><source srcset="images/draco-bulkhead-fea.png" media="(prefers-color-scheme: dark)"><img src="images/draco-bulkhead-fea-light.png" width="1000" height="854" loading="lazy" decoding="async" alt="Von Mises stress map of the aluminum bulkhead, highest at the central eyebolt hole"></picture></div><p class="cap">Bulkhead stress at the 2,136 lbf design load, solved in Python with the thickness map from the CAD. Peak 257 MPa at the eyebolt hole against 276 MPa yield; the rest of the plate stays under 125 MPa and deflects 0.009 in.</p></div>
+        <div><div class="photo fit lim" style="aspect-ratio:700/1442;max-height:640px"><img src="images/draco-bay-iso.png" width="700" height="1442" loading="lazy" decoding="async" alt="Render of the assembled recovery bay from above, aluminum bulkhead with a forged eyebolt and threaded rods"></div><p class="cap">Assembled bay: aluminum bulkheads and forged eyebolts.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1000/854"><picture><source srcset="images/draco-bulkhead-fea.png" media="(prefers-color-scheme: dark)"><img src="images/draco-bulkhead-fea-light.png" width="1000" height="854" loading="lazy" decoding="async" alt="Von Mises stress map of the aluminum bulkhead, highest at the central eyebolt hole"></picture></div><p class="cap">Bulkhead at the 2,136 lbf design load: 257 MPa peak vs 276 MPa yield.</p></div>
       </div>
       <div class="p-gallery one schem">
-        <div><div class="photo fit" style="aspect-ratio:1400/528"><picture><source srcset="images/draco-schematic-blueraven.png" media="(prefers-color-scheme: dark)"><img src="images/draco-schematic-blueraven-light.png" width="1400" height="528" loading="lazy" decoding="async" alt="Wiring schematic of the Blue Raven 1 primary altimeter: 1S LiPo, pull-pin switch B, drogue and main primary e-matches"></picture></div><p class="cap">Primary: Blue Raven 1 on a 1S LiPo and switch side B, firing the primary drogue and main charges.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:1400/449"><picture><source srcset="images/draco-schematic-fluctus.png" media="(prefers-color-scheme: dark)"><img src="images/draco-schematic-fluctus-light.png" width="1400" height="449" loading="lazy" decoding="async" alt="Wiring schematic of the Fluctus 2 backup altimeter: 2S LiPo, pull-pin switch A, drogue and main backup e-matches"></picture></div><p class="cap">Backup: Fluctus 2 on a 2S LiPo and switch side A, with its own drogue and main charges.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1400/528"><picture><source srcset="images/draco-schematic-blueraven.png" media="(prefers-color-scheme: dark)"><img src="images/draco-schematic-blueraven-light.png" width="1400" height="528" loading="lazy" decoding="async" alt="Wiring schematic of the Blue Raven 1 primary altimeter: 1S LiPo, pull-pin switch B, drogue and main primary e-matches"></picture></div><p class="cap">Primary: Blue Raven 1.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1400/449"><picture><source srcset="images/draco-schematic-fluctus.png" media="(prefers-color-scheme: dark)"><img src="images/draco-schematic-fluctus-light.png" width="1400" height="449" loading="lazy" decoding="async" alt="Wiring schematic of the Fluctus 2 backup altimeter: 2S LiPo, pull-pin switch A, drogue and main backup e-matches"></picture></div><p class="cap">Backup: Fluctus 2, with its own battery, switch side and charges.</p></div>
       </div>
     </article>
 
@@ -399,7 +397,8 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
       <div class="p-head">
         <div>
           <h2>Active cooling laptop stand</h2>
-          <p class="when">Personal project · v1 built, v2 in design</p>
+          <p class="when">Personal project</p>
+          <p class="status"><i aria-hidden="true"></i><span>Status</span> v1 built and in daily use. v2 modeled and simulated, build next.</p>
         </div>
         <p class="one">Fusion 360 model, Ansys Fluent CFD, 3D printed parts, XIAO ESP32-C3 fan control.</p>
       </div>
@@ -407,7 +406,7 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
       <p class="cap pending">The finished stand. Photo coming.</p>
       <div class="p-body">
         <div class="p-text">
-          <p>My laptop runs hot, so I built a stand that pushes air into its intake. I used it to practice the whole process: model it in Fusion 360, check the design in Ansys before printing anything, print the parts, and write the Arduino code that drives the fans.</p>
+          <p>My laptop runs hot, so I built a stand that pushes air into its intake. v1 is printed and in use. For v2 I sealed the space under the laptop and ran CFD on it before printing anything.</p>
         </div>
         <div class="facts">
           <div><span>CAD</span><b>Fusion 360</b></div>
@@ -415,26 +414,25 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
           <div><span>Fans</span><b>2x Arctic P12 Pro PST, 120 mm</b></div>
           <div><span>Parts</span><b>3D printed</b></div>
           <div><span>Control</span><b>XIAO ESP32-C3, Arduino IDE</b></div>
-          <div><span>Status</span><b>v1 built and in use; v2 (shown here) modeled and simulated</b></div>
           <div><span>Result</span><b>+35% laptop airflow in CFD, 20 to 26.9 CFM</b></div>
         </div>
       </div>
       <div class="p-gallery">
-        <div><div class="photo fit" style="aspect-ratio:1400/779"><img src="images/stand-cad.png" width="1400" height="779" loading="lazy" decoding="async" alt="Fusion 360 render of the stand: sealed plenum with two 120 mm fans, gasket, folding rear legs and an orange controller box with a knob and screen"></div><p class="cap">The Fusion 360 model: two 120 mm fans in a sealed plenum, a gasket around the top, folding rear legs and the ESP32 controller with its knob and screen.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:1200/675"><picture><source srcset="images/stand-airflow-pulse-still.png" media="(prefers-reduced-motion: reduce)"><img src="images/stand-airflow-pulse.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Animated CFD pathlines: air from the two stand fans pulsing through the sealed plenum into the laptop intake"></picture></div><p class="cap">Air from the two stand fans pulses through the sealed plenum into the laptop's intake. Colored by speed.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1400/779"><img src="images/stand-cad.png" width="1400" height="779" loading="lazy" decoding="async" alt="Fusion 360 render of the stand: sealed plenum with two 120 mm fans, gasket, folding rear legs and an orange controller box with a knob and screen"></div><p class="cap">Fusion 360 model: two 120 mm fans in a sealed plenum.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1200/675"><picture><source srcset="images/stand-airflow-pulse-still.png" media="(prefers-reduced-motion: reduce)"><img src="images/stand-airflow-pulse.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Animated CFD pathlines: air from the two stand fans pulsing through the sealed plenum into the laptop intake"></picture></div><p class="cap">Fan air pulsing through the plenum into the laptop intake.</p></div>
       </div>
       <p class="sub-h">CFD</p>
       <div class="p-gallery one">
-        <div><div class="photo fit" style="aspect-ratio:1400/591"><img src="images/stand-plenum-velocity.png" width="1400" height="591" loading="lazy" decoding="async" alt="Top view of air speed inside the sealed plenum, two fan jets feeding the laptop intake grille"></div><div class="legend"><span>0</span><i></i><span>4 m/s</span></div><p class="cap">Top view inside the sealed plenum with the fans at 100%. The two fan jets spread out under the laptop's intake grille and build about 52 Pa.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1400/591"><img src="images/stand-plenum-velocity.png" width="1400" height="591" loading="lazy" decoding="async" alt="Top view of air speed inside the sealed plenum, two fan jets feeding the laptop intake grille"></div><div class="legend"><span>0</span><i></i><span>4 m/s</span></div><p class="cap">Inside the plenum at full fan speed: about 52 Pa under the intake.</p></div>
       </div>
       <div class="p-gallery pair">
-        <div><div class="photo fit" style="aspect-ratio:1000/377"><img src="images/stand-side-flat.png" width="1000" height="377" loading="lazy" decoding="async" alt="Side cut through fan 1 with the stand flat, colored by air speed"></div><p class="cap">Flat: 26.9 CFM into the laptop.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:1000/378"><img src="images/stand-side-20deg.png" width="1000" height="378" loading="lazy" decoding="async" alt="Side cut through fan 1 with the stand at its maximum 19.9 degree tilt, colored by air speed"></div><p class="cap">19.9° tilt, the maximum: 27.2 CFM.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1000/377"><img src="images/stand-side-flat.png" width="1000" height="377" loading="lazy" decoding="async" alt="Side cut through fan 1 with the stand flat, colored by air speed"></div><p class="cap">Flat: 26.9 CFM.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1000/378"><img src="images/stand-side-20deg.png" width="1000" height="378" loading="lazy" decoding="async" alt="Side cut through fan 1 with the stand at its maximum 19.9 degree tilt, colored by air speed"></div><p class="cap">Full 19.9° tilt: 27.2 CFM.</p></div>
       </div>
-      <p class="cap">Side cut through fan 1, flat and at full tilt. The gasket seals the plenum, so the angle changes airflow by under 1%; 10.5° also gives 27.2 CFM.</p>
+      <p class="cap">Tilt changes airflow by under 1%.</p>
       <div class="p-gallery">
-        <div><div class="photo fit" style="aspect-ratio:1200/453"><img src="images/stand-exhaust-temperature.png" width="1200" height="453" loading="lazy" decoding="async" alt="Side cut through the laptop rear exhaust colored by temperature, hot air leaving behind the laptop"></div><div class="legend temp"><span>25</span><i></i><span>42 °C</span></div><p class="cap">Side cut through the rear exhaust. Hot air leaves behind the laptop and is not pulled back in; the intake stays at 25.2 °C.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:800/476"><picture><source srcset="images/stand-sweep-velocity-still.png" media="(prefers-reduced-motion: reduce)"><img src="images/stand-sweep-velocity.webp" width="800" height="476" loading="lazy" decoding="async" alt="Animated horizontal slice sweeping up through the stand, colored by air speed"></picture></div><p class="cap">A slice sweeps up through the stand and back down, showing air speed from the fans to the grille.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1200/453"><img src="images/stand-exhaust-temperature.png" width="1200" height="453" loading="lazy" decoding="async" alt="Side cut through the laptop rear exhaust colored by temperature, hot air leaving behind the laptop"></div><div class="legend temp"><span>25</span><i></i><span>42 °C</span></div><p class="cap">Hot exhaust leaves behind the laptop; the intake stays at 25.2 °C.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:800/476"><picture><source srcset="images/stand-sweep-velocity-still.png" media="(prefers-reduced-motion: reduce)"><img src="images/stand-sweep-velocity.webp" width="800" height="476" loading="lazy" decoding="async" alt="Animated horizontal slice sweeping up through the stand, colored by air speed"></picture></div><p class="cap">Air speed, slice by slice through the stand.</p></div>
       </div>
       <div class="bars" role="table" aria-label="Laptop intake airflow by case">
         <p class="bars-h">Laptop intake airflow</p>
@@ -445,7 +443,7 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         <div class="bar on" role="row"><span role="cell">Fans 100%, 10.5° tilt</span><span class="track"><i style="width:90.7%"></i></span><b role="cell">27.2 CFM</b></div>
         <div class="bar on" role="row"><span role="cell">Fans 100%, 19.9° tilt</span><span class="track"><i style="width:90.7%"></i></span><b role="cell">27.2 CFM</b></div>
       </div>
-      <p class="cap note">Ansys Fluent Student, 0.85M-cell mesh, k-omega SST with energy. The laptop is a simplified box and its fan curve is estimated, so these numbers compare designs rather than predict exact temperatures. * The 60% case used an earlier grille model.</p>
+      <p class="cap note">Ansys Fluent Student, 0.85M cells. The laptop is a simplified box, so these numbers compare designs. * Earlier grille model.</p>
     </article>
   </section>
 
