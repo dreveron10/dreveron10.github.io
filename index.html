@@ -114,6 +114,10 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
 .intro:has(> .portrait.pending) .sub{max-width:64ch}
 .intro:has(> .portrait.pending) .sub p{font-size:clamp(19px,1.7vw,23px)}
 .p-gallery.schem{max-width:980px;gap:clamp(28px,4vw,48px)}
+.p-gallery.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.photo.real{background:none}
+.photo.real img,.photo.real video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;padding:0}
+.p-gallery.clip{max-width:860px}
 .p-gallery.pair{grid-template-columns:1fr 1fr}
 .p-gallery.pair+.cap{margin-top:14px}
 @media (max-width:760px){.p-gallery.pair{grid-template-columns:1fr}}
@@ -219,6 +223,7 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
   .p-index a span+span{text-align:left;font-size:14px}
   .photo.tall.fit{aspect-ratio:1}
   .photo.fit.lim{max-height:56vh!important}
+  .p-gallery.four{grid-template-columns:1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -323,13 +328,18 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         <div class="chart" id="ch-orcfd" role="img" aria-label="Stability margin at Mach 0.3: OpenRocket 2.05 to 1.41 cal from 0 to 8 degrees, Fluent CFD 2.36 to 2.22 cal from 2 to 8 degrees"></div>
         <p class="cap">Stability margin at Mach 0.3. Fluent puts the center of pressure 1.3 to 2.2 in further aft than Barrowman, so OpenRocket is the conservative design number.</p>
       </figure>
-      <p class="sub-h pending">Build</p>
+      <p class="sub-h">Build</p>
+      <div class="p-gallery four">
+        <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-fins-saw.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Diego cutting a birch fin on a table saw"></div><p class="cap">Cutting the 6 mm birch fins on the table saw.</p></div>
+        <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-fin-jig.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Birch fins held against the airframe by a brown 3D-printed alignment jig"></div><p class="cap">Fins held square in the printed alignment jig.</p></div>
+        <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-fillets.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Fin can masked with blue tape along each fin root for the epoxy fillets"></div><p class="cap">Masked for the epoxy fillets.</p></div>
+        <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-primer.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="The assembled rocket standing in gray primer against a white wall"></div><p class="cap">In primer, before the navy and silver.</p></div>
+      </div>
+      <div class="p-gallery one clip">
+        <div><div class="photo real" style="aspect-ratio:16/9"><video src="images/zafiro-nose-separation.mp4" poster="images/zafiro-nose-separation-still.jpg" width="960" height="540" autoplay muted loop playsinline preload="metadata" aria-label="Ground test: the ejection charge fires and pushes the nose cone off the airframe"></video></div><p class="cap">Nose cone separation test: the ejection charge fires and pushes the nose off the airframe.</p></div>
+      </div>
       <div class="p-gallery three pending">
         <div><div class="photo wide" role="img" aria-label="Photo placeholder"></div><p class="cap">Printing the fin can parts. Photo coming.</p></div>
-        <div><div class="photo wide" role="img" aria-label="Photo placeholder"></div><p class="cap">Fins in the alignment jig. Photo coming.</p></div>
-        <div><div class="photo wide" role="img" aria-label="Photo placeholder"></div><p class="cap">Paint and finish. Photo coming.</p></div>
-      </div>
-      <div class="p-gallery pending">
         <div><div class="photo wide" role="img" aria-label="Photo placeholder"></div><p class="cap">The finished rocket. Photo coming.</p></div>
         <div><div class="photo tall" role="img" aria-label="Photo placeholder"></div><p class="cap">AV bay, assembled. Photo coming.</p></div>
       </div>
@@ -569,5 +579,8 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
 })();
 </script>
 
+<script>
+(() => { try { if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }); } catch (e) {} })();
+</script>
 </body>
 </html>
