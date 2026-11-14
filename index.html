@@ -191,6 +191,7 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
   .intro{padding-block:40px 48px}
   .intro .sub p{font-size:17px}
   .intro .portrait .photo{aspect-ratio:4/3}
+  .intro .portrait .photo.real{aspect-ratio:4/5}
   .p-head .one{font-size:18px;justify-self:start}
   .facts{grid-template-columns:1fr;max-width:none;justify-self:start}
   .facts div:nth-child(2){border-top:1px solid var(--line);padding-top:12px}
@@ -255,9 +256,9 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         </div>
       </div>
     </div>
-    <div class="portrait pending">
-      <div class="photo tall" role="img" aria-label="Photo placeholder"></div>
-      <p class="cap">Photo coming.</p>
+    <div class="portrait">
+      <div class="photo tall real"><img src="images/diego-zafiro.jpg" width="960" height="1200" decoding="async" alt="Diego holding ZAFIRO I, painted navy and silver"></div>
+      <p class="cap">With ZAFIRO I, painted and ready for final assembly.</p>
     </div>
   </section>
 
@@ -336,12 +337,12 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-fillets.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Fin can masked with blue tape along each fin root for the epoxy fillets"></div><p class="cap">Masked for the epoxy fillets.</p></div>
         <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-primer.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="The assembled rocket standing in gray primer against a white wall"></div><p class="cap">In primer, before the navy and silver.</p></div>
       </div>
-      <div class="p-gallery one clip">
+      <div class="p-gallery flip">
+        <div><div class="photo real" style="aspect-ratio:2/3"><img src="images/zafiro-finished.jpg" width="900" height="1350" loading="lazy" decoding="async" alt="ZAFIRO I finished: navy body with the ZAFIRO livery, silver nose, white and teal fins, on a printed stand"></div><p class="cap">Finished: navy and silver, with the ZAFIRO livery.</p></div>
         <div><div class="photo real" style="aspect-ratio:16/9"><video src="images/zafiro-nose-separation.mp4" poster="images/zafiro-nose-separation-still.jpg" width="960" height="540" autoplay muted loop playsinline preload="metadata" aria-label="Ground test: the ejection charge fires and pushes the nose cone off the airframe"></video></div><p class="cap">Nose cone separation test.</p></div>
       </div>
       <div class="p-gallery three pending">
         <div><div class="photo wide" role="img" aria-label="Photo placeholder"></div><p class="cap">Printing the fin can parts. Photo coming.</p></div>
-        <div><div class="photo wide" role="img" aria-label="Photo placeholder"></div><p class="cap">The finished rocket. Photo coming.</p></div>
         <div><div class="photo tall" role="img" aria-label="Photo placeholder"></div><p class="cap">AV bay, assembled. Photo coming.</p></div>
       </div>
       <p class="sub-h pending">Flight</p>
