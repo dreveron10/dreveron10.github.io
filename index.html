@@ -267,6 +267,7 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
     <ul class="p-index">
       <li><a href="#zafiro"><span>ZAFIRO I</span><span>Level 1 certification rocket</span></a></li>
       <li><a href="#draco"><span>Draco Recovery</span><span>NASA Student Launch, recovery co-lead</span></a></li>
+      <li><a href="#launch"><span>Draco launch control system</span><span>Ground support for NASA Student Launch</span></a></li>
       <li><a href="#stand"><span>Active cooling laptop stand</span><span>Personal project, CFD</span></a></li>
     </ul>
 
@@ -358,7 +359,7 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         <div>
           <h2>Draco Recovery</h2>
           <p class="when">NASA Student Launch · Recovery co-lead, 2026-27</p>
-          <p class="status"><i aria-hidden="true"></i><span>Status</span> PDR submitted Oct 29. Subscale flight Dec 11, CDR due Jan 7.</p>
+          <p class="status"><i aria-hidden="true"></i><span>Status</span> Subscale flown Dec 6. CDR due Jan 7.</p>
         </div>
         <p class="one">Dual-deploy recovery for the 2026-27 vehicle, with independent primary and backup altimeters.</p>
       </div>
@@ -380,9 +381,30 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
           <div><span>2025-26</span><b>4 flights, 4 recoveries, 11th of 32</b></div>
         </div>
       </div>
-      <div class="p-gallery pending">
-        <div><div class="photo wide" role="img" aria-label="Photo placeholder"></div><p class="cap">The sled, out of the bay. Photo coming.</p></div>
-        <div><div class="photo tall" role="img" aria-label="Photo placeholder"></div><p class="cap">Under canopy. Photo coming.</p></div>
+      <p class="sub-h">Subscale flight, Dec 6</p>
+      <div class="p-body">
+        <div class="p-text">
+          <p>Draco's first flight with black powder separation, and the first launch on my launch control system. Both altimeters fired and both chutes opened within about 0.5 s of their charges.</p>
+        </div>
+        <div class="facts">
+          <div><span>Motor</span><b>Cesaroni K160</b></div>
+          <div><span>Apogee</span><b>4,183 ft AGL (sim 4,010 to 4,220 ft at 12 to 15 mph wind)</b></div>
+          <div><span>Max speed</span><b>414 ft/s (sim 417)</b></div>
+          <div><span>Altimeters</span><b>Blue Raven primary, EasyMini backup</b></div>
+          <div><span>Deployment</span><b>Drogue at apogee + 1 s, main at 595 ft (set 600)</b></div>
+          <div><span>Descent</span><b>About 60 ft/s under drogue, 19 to 21 ft/s under main (sim 19.2), 83 s total</b></div>
+          <div><span>Drift</span><b>140 ft from the pad</b></div>
+        </div>
+      </div>
+      <div class="p-gallery four">
+        <div><div class="photo real" style="aspect-ratio:9/16"><video src="images/draco-subscale-takeoff.mp4" poster="images/draco-subscale-takeoff-still.jpg" width="720" height="1280" autoplay muted loop playsinline preload="metadata" aria-label="The subscale rocket leaving the rail in a cloud of motor smoke"></video></div><p class="cap">Liftoff.</p></div>
+        <div><div class="photo real" style="aspect-ratio:9/16"><video src="images/draco-subscale-landing.mp4" poster="images/draco-subscale-landing-still.jpg" width="720" height="1280" autoplay muted loop playsinline preload="metadata" aria-label="The subscale rocket descending under its main parachute"></video></div><p class="cap">Coming down under the main.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:9/16"><img src="images/draco-subscale-sled-front.webp" width="560" height="1052" loading="lazy" decoding="async" alt="Subscale avionics sled, primary side: Blue Raven, WAGO connectors, two switches and two LiPo batteries"></div><p class="cap">Sled, primary side: Blue Raven.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:9/16"><img src="images/draco-subscale-sled-back.webp" width="560" height="1421" loading="lazy" decoding="async" alt="Subscale avionics sled, backup side: EasyMini altimeter"></div><p class="cap">Backup side: EasyMini.</p></div>
+      </div>
+      <div class="p-gallery pair pending">
+        <div><div class="photo wide" role="img" aria-label="Photo placeholder"></div><p class="cap">At the pad. Photo coming.</p></div>
+        <div><div class="photo wide" role="img" aria-label="Photo placeholder"></div><p class="cap">Prepping the bay. Photo coming.</p></div>
       </div>
       <div class="p-gallery flip">
         <div><div class="photo fit lim" style="aspect-ratio:700/1442;max-height:640px"><img src="images/draco-bay-iso.png" width="700" height="1442" loading="lazy" decoding="async" alt="Render of the assembled recovery bay from above, aluminum bulkhead with a forged eyebolt and threaded rods"></div><p class="cap">Assembled bay: aluminum bulkheads and forged eyebolts.</p></div>
@@ -391,6 +413,44 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
       <div class="p-gallery one schem">
         <div><div class="photo fit" style="aspect-ratio:1400/528"><picture><source srcset="images/draco-schematic-blueraven.png" media="(prefers-color-scheme: dark)"><img src="images/draco-schematic-blueraven-light.png" width="1400" height="528" loading="lazy" decoding="async" alt="Wiring schematic of the Blue Raven 1 primary altimeter: 1S LiPo, pull-pin switch B, drogue and main primary e-matches"></picture></div><p class="cap">Primary: Blue Raven 1.</p></div>
         <div><div class="photo fit" style="aspect-ratio:1400/449"><picture><source srcset="images/draco-schematic-fluctus.png" media="(prefers-color-scheme: dark)"><img src="images/draco-schematic-fluctus-light.png" width="1400" height="449" loading="lazy" decoding="async" alt="Wiring schematic of the Fluctus 2 backup altimeter: 2S LiPo, pull-pin switch A, drogue and main backup e-matches"></picture></div><p class="cap">Backup: Fluctus 2, with its own battery, switch side and charges.</p></div>
+      </div>
+    </article>
+
+    <article class="project" id="launch">
+      <div class="p-head">
+        <div>
+          <h2>Draco launch control system</h2>
+          <p class="when">NASA Student Launch · Ground support, 2026</p>
+          <p class="status"><i aria-hidden="true"></i><span>Status</span> Built and tested. Flown Dec 6, 2026.</p>
+        </div>
+        <p class="one">A pad box at the rail and a handheld controller at the launch tent, 500 ft apart.</p>
+      </div>
+      <div class="photo real" style="aspect-ratio:1600/1104"><img src="images/launch-system-built.jpg" width="1600" height="1104" loading="lazy" decoding="async" alt="The two built units on a wooden table: a white-faced DRACO pad box with an ON/OFF toggle and LIVE light, and a black handheld with a key, a covered ARM switch and a FIRE button"></div>
+      <p class="cap">Pad box and handheld, as built.</p>
+      <div class="p-body">
+        <div class="p-text">
+          <p>I designed and built Draco's launch controller. The relay that fires the igniter sits in the pad box, so the long cable only carries the fire signal. Firing takes the key, the covered ARM switch and the FIRE button, and nothing on the handheld is live until the pad box is switched on.</p>
+          <p>At the Dec 6 subscale launch it was set up and tested in 10 minutes and worked as intended.</p>
+        </div>
+        <div class="facts">
+          <div><span>Units</span><b>Pad box at the rail, handheld at the launch tent</b></div>
+          <div><span>Cable</span><b>500 ft, 4-pin trailer plug</b></div>
+          <div><span>Power</span><b>12 V SLA battery</b></div>
+          <div><span>Controls</span><b>Key, covered ARM switch, FIRE button; ON, ARMED and CONT lights</b></div>
+          <div><span>Firing</span><b>Relay at the pad, 2 to 3 A at the igniter (e-matches need about 1 A)</b></div>
+          <div><span>Protection</span><b>2 A fast fuse, reverse-polarity diode, flyback diode on the relay</b></div>
+          <div><span>Enclosures</span><b>3D printed PETG with red inlays</b></div>
+          <div><span>Setup</span><b>10 minutes at the field</b></div>
+        </div>
+      </div>
+      <div class="p-gallery pair">
+        <div><div class="photo fit" style="aspect-ratio:7/6"><img src="images/launch-padbox-cad.png" width="778" height="640" loading="lazy" decoding="async" alt="Fusion 360 render of the pad box: black enclosure with a white faceplate, ON/OFF toggle, LIVE light and DRACO PAD BOX label"></div><p class="cap">Pad box in Fusion 360.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:7/6"><img src="images/launch-handheld-cad.png" width="840" height="756" loading="lazy" decoding="async" alt="Fusion 360 render of the handheld controller: key switch, red ARM cover, FIRE button and ON, ARMED and CONT lights"></div><p class="cap">Handheld in Fusion 360. The built one has a black faceplate.</p></div>
+      </div>
+      <p class="cap note">The first reverse-polarity diode burned out behind a 10 A fuse. I dropped the fuse to 2 A so it opens before the diode fails.</p>
+      <div class="p-gallery one schem">
+        <div><div class="photo fit" style="aspect-ratio:2000/1133"><a href="images/launch-sch-padbox-light.png" target="_blank" rel="noopener" aria-label="Open the full-size schematic"><picture><source srcset="images/launch-sch-padbox.png" media="(prefers-color-scheme: dark)"><img src="images/launch-sch-padbox-light.png" width="2000" height="1133" loading="lazy" decoding="async" alt="Pad box schematic: 12 V SLA battery, 2 A fuse, 1N5408 diode, ARM switch with lamp, LIVE light, relay K1 with both poles in series to the igniter, flyback diode, 4-pin connector to the cable"></picture></a></div><p class="cap">Pad box schematic. Tap to open full size.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:2000/1264"><a href="images/launch-sch-handheld-light.png" target="_blank" rel="noopener" aria-label="Open the full-size schematic"><picture><source srcset="images/launch-sch-handheld.png" media="(prefers-color-scheme: dark)"><img src="images/launch-sch-handheld-light.png" width="2000" height="1264" loading="lazy" decoding="async" alt="Handheld schematic: key switch, ARM switch, momentary FIRE button, ON, ARMED and CONT lamps, 2.2 kilohm resistor limiting continuity current to about 5 mA"></picture></a></div><p class="cap">Handheld schematic. The CONT light runs about 5 mA through the igniter, well below its no-fire current.</p></div>
       </div>
     </article>
 
