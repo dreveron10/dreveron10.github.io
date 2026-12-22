@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Diego Reverón</title>
+<title>Diego Reverón | Mechanical Engineering, UPR Mayagüez</title>
 <meta name="description" content="Diego Reverón, mechanical engineering student at UPR Mayagüez. Rocket recovery systems, avionics, and things I build.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#FAFAF9" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0E0E0F" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Diego Reverón">
+<meta property="og:title" content="Diego Reverón | Mechanical Engineering, UPR Mayagüez">
 <meta property="og:description" content="Mechanical engineering student at UPR Mayagüez. Rocket recovery systems, avionics, and things I build.">
 <meta property="og:url" content="https://dreveron10.github.io/">
 <meta property="og:image" content="https://dreveron10.github.io/images/og-2.png">
@@ -18,11 +18,10 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://dreveron10.github.io/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
-<script type="module" src="https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js"></script>
+<link rel="preload" href="fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/instrument-sans-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/instrument-sans-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 /* Layout: a quiet photo-led scroll. Big images, short first-person text, one column of type set left, no boxes. */
 :root{
   --bg:#FAFAF9; --fg:#141414; --muted:#6F6F6B; --line:#E3E3DF; --photo:#DADBD6; --photo-2:#CBCDC7; --link:#1C43C9;
@@ -229,6 +228,30 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
   .photo.fit.lim{max-height:56vh!important}
   .p-gallery.four{grid-template-columns:1fr 1fr}
 }
+
+/* links under the intro, and the fold-out sections */
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.go{display:flex;gap:24px;flex-wrap:wrap;font-size:17px}
+.go a{border-bottom:1px solid var(--fg);padding-bottom:2px}
+.go a:hover{color:var(--link);border-color:var(--link)}
+.p-body.lead{margin-top:0}
+.more{margin-top:clamp(40px,5vw,72px);border-block:1px solid var(--line)}
+.more summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto 20px;gap:16px;align-items:baseline;padding:18px 0;font-size:clamp(17px,1.5vw,20px)}
+.more summary::-webkit-details-marker{display:none}
+.more summary span+span{font-size:15px;color:var(--muted);text-align:right}
+.more summary::after{content:"+";font-size:22px;line-height:1;color:var(--muted);text-align:right}
+.more[open] summary::after{content:"\2212"}
+.more summary:hover,.more summary:hover span+span,.more summary:hover::after{color:var(--link)}
+.more summary:focus-visible{outline:2px solid var(--link);outline-offset:4px;border-radius:2px}
+.more[open]{padding-bottom:clamp(32px,4vw,56px)}
+.more>.p-gallery:first-of-type{margin-top:clamp(20px,2.5vw,32px)}
+@media (max-width:760px){
+  .more summary{grid-template-columns:1fr 20px;gap:2px 12px}
+  .more summary span+span{grid-column:1;grid-row:2;text-align:left;font-size:14px}
+  .more summary::after{grid-column:2;grid-row:1}
+}
+@media (max-width:420px){.nav{font-size:14px}.nav ul{gap:14px}}
+@media (max-width:380px){.nav{font-size:13px}.nav ul{gap:11px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -239,6 +262,7 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
     <a class="name" href="#top">Diego Reverón</a>
     <ul>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="resume/Diego-Reveron-Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
       <li><a href="mailto:diego.reveron@upr.edu">Email</a></li>
       <li><a href="https://github.com/dreveron10" target="_blank" rel="noopener">GitHub</a></li>
     </ul>
@@ -246,6 +270,7 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
 
   <section class="intro" id="top">
     <div>
+      <h1 class="sr">Diego Reverón, mechanical engineering student</h1>
       <div class="sub">
         <p>I'm a mechanical engineering student at the University of Puerto Rico at Mayagüez. I co-lead recovery on Draco, the campus NASA Student Launch team, and on my own time I'm building a rocket for my Level 1 high power certification. Recovery systems, avionics, and the hardware around them.</p>
         <div class="meta">
@@ -254,10 +279,15 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
           <span>Tripoli Rocketry Association member</span>
           <span>Mayagüez, Puerto Rico</span>
         </div>
+        <div class="go">
+          <a href="resume/Diego-Reveron-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="https://www.linkedin.com/in/diego-reveron-3753a5369" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/dreveron10" target="_blank" rel="noopener">GitHub</a>
+        </div>
       </div>
     </div>
     <div class="portrait">
-      <div class="photo tall real"><img src="images/diego-zafiro-2.jpg" width="960" height="1200" decoding="async" alt="Diego holding ZAFIRO I, painted navy and silver"></div>
+      <div class="photo tall real"><img src="images/diego-zafiro-2.webp" width="960" height="1200" decoding="async" fetchpriority="high" alt="Diego holding ZAFIRO I, painted navy and silver"></div>
       <p class="cap">With ZAFIRO I, painted and ready for final assembly.</p>
     </div>
   </section>
@@ -276,11 +306,11 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         <div>
           <h2>ZAFIRO I</h2>
           <p class="when">Level 1 certification rocket · 2026</p>
-          <p class="status"><i aria-hidden="true"></i><span>Status</span> Painted. Final assembly and ground tests next, then the L1 flight, targeted for late Nov to early Dec 2026.</p>
+          <p class="status"><i aria-hidden="true"></i><span>Status</span> Painted. Final assembly and ground tests next, then the L1 flight.</p>
         </div>
         <p class="one">2.68 inch Blue Tube airframe, AeroTech I218R, about 3,100 ft apogee.</p>
       </div>
-      <div class="photo hero fit"><img src="images/zafiro-side.png" width="1800" height="447" alt="Side render of ZAFIRO I: navy airframe with the ZAFIRO livery and a silver nose cone"></div>
+      <div class="photo hero fit"><img src="images/zafiro-side.webp" width="1800" height="447" alt="Side render of ZAFIRO I: navy airframe with the ZAFIRO livery and a silver nose cone"></div>
       <p class="cap">ZAFIRO I in Fusion 360.</p>
       <div class="p-body">
         <div class="p-text">
@@ -297,55 +327,59 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
           <div><span>Tools</span><b>Fusion 360, OpenRocket, Ansys Fluent, Explicit Dynamics, Static Structural</b></div>
         </div>
       </div>
-      <div class="viewer">
-        <model-viewer id="zafiro3d" alt="Interactive 3D model of ZAFIRO I" camera-controls auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" shadow-intensity="0.6" exposure="1.05" camera-orbit="35deg 78deg 2.4m" min-camera-orbit="auto auto 1.2m" max-camera-orbit="auto auto 4m" interaction-prompt="none" loading="lazy" poster="images/zafiro-side.png"></model-viewer>
-        <p class="cap"><span>Drag to turn, scroll to zoom.</span></p>
-      </div>
-      <div class="p-gallery flip">
-        <div><div class="photo tall fit"><img src="images/zafiro-recovery-train.png" width="309" height="1125" loading="lazy" decoding="async" alt="Render of the recovery train: parachute in its deployment bag, Nomex protector, swivel and quick links"></div><p class="cap">Recovery train: chute, Nomex, swivel and quick links.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:1600/935"><picture><source srcset="images/zafiro-impact-concrete-peak.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-impact-concrete-peak-light.png" width="1600" height="935" loading="lazy" decoding="async" alt="Explicit Dynamics stress in the fin can at the peak of a concrete landing, red at the leading fin root"></picture></div><p class="cap">Tail-first landing on concrete at 4.9 m/s: 129 MPa at the fin root, above the 70 MPa birch limit (red).</p></div>
-      </div>
-      <div class="p-gallery flip">
-        <div><div class="photo tall fit"><img src="images/zafiro-sled.png" width="350" height="1135" loading="lazy" decoding="async" alt="Render of the printed avionics sled with the Blue Raven, battery, GPS antenna and bulkhead"></div><p class="cap">Printed AV sled: Blue Raven, battery and GPS.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:1600/937"><picture><source srcset="images/zafiro-impact-sand-peak.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-impact-sand-peak-light.png" width="1600" height="937" loading="lazy" decoding="async" alt="Explicit Dynamics stress in the fin can at the peak of a sand landing, on the same 70 MPa scale"></picture></div><p class="cap">Same landing on sand: 79 MPa peak. Marginal, likely survives.</p></div>
-      </div>
-      <div class="p-gallery one">
-        <div><div class="photo fit" style="aspect-ratio:1600/632"><picture><source srcset="images/zafiro-bulkhead-snatch.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-bulkhead-snatch-light.png" width="1600" height="632" loading="lazy" decoding="async" alt="Static structural von Mises stress on both faces of the printed AV bulkhead under a 260 lbf snatch load"></picture></div><p class="cap">AV bulkhead at a 260 lbf snatch load: 17.5 MPa, 2.9x on PETG.</p></div>
-      </div>
-      <div class="p-gallery one">
-        <div><div class="photo fit" style="aspect-ratio:1600/572"><picture><source srcset="images/zafiro-cfd-streamlines-8deg.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-cfd-streamlines-8deg-light.png" width="1600" height="572" loading="lazy" decoding="async" alt="CFD streamlines around ZAFIRO I at 8 degrees angle of attack, colored by velocity"></picture></div><p class="cap">Fluent streamlines at Mach 0.3, 8° angle of attack.</p></div>
-      </div>
-      <div class="p-gallery one">
-        <div><div class="photo fit" style="aspect-ratio:1600/577"><picture><source srcset="images/zafiro-cfd-surface-cp-8deg.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-cfd-surface-cp-8deg-light.png" width="1600" height="577" loading="lazy" decoding="async" alt="CFD surface pressure coefficient on ZAFIRO I at 8 degrees angle of attack"></picture></div><p class="cap">Surface pressure at 8°. The fins move the center of pressure aft.</p></div>
-      </div>
-      <p class="sub-h">Flight simulation</p>
-      <figure class="chart-fig">
-        <div class="chart" id="ch-ascent" role="img" aria-label="OpenRocket ascent: altitude peaks at 3,122 ft at 13.1 s, vertical speed peaks at 578 ft/s, acceleration peaks at 16.9 g"></div>
-        <p class="cap">OpenRocket flight in 5 mph wind. Dashed lines: burnout, apogee, motor backup.</p>
-      </figure>
-      <div class="p-gallery pair">
-        <figure class="chart-fig"><div class="chart" id="ch-wind-stab" role="img" aria-label="Rail exit stability falls from 2.12 cal in calm air to 1.10 cal at 20 mph wind"></div><p class="cap">Off-rail stability stays above 1 cal up to 20 mph.</p></figure>
-        <figure class="chart-fig"><div class="chart" id="ch-wind-drift" role="img" aria-label="Landing distance grows from 3 ft in calm air to 5,045 ft at 20 mph wind"></div><p class="cap">Drift: 1,269 ft at 5 mph, 5,045 ft at 20 mph.</p></figure>
-      </div>
-      <figure class="chart-fig">
-        <div class="chart" id="ch-orcfd" role="img" aria-label="Stability margin at Mach 0.3: OpenRocket 2.05 to 1.41 cal from 0 to 8 degrees, Fluent CFD 2.36 to 2.22 cal from 2 to 8 degrees"></div>
-        <p class="cap">CFD puts the center of pressure further aft, so OpenRocket is the conservative number.</p>
-      </figure>
       <p class="sub-h">Build</p>
       <div class="p-gallery four">
-        <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-fins-saw.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Diego cutting a birch fin on a table saw"></div><p class="cap">Cutting the 6 mm birch fins on the table saw.</p></div>
-        <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-fin-jig.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Birch fins held against the airframe by a brown 3D-printed alignment jig"></div><p class="cap">Fins held square in the printed alignment jig.</p></div>
-        <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-fillets.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="Fin can masked with blue tape along each fin root for the epoxy fillets"></div><p class="cap">Masked for the epoxy fillets.</p></div>
+        <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-fins-saw.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Diego cutting a birch fin on a table saw"></div><p class="cap">Cutting the 6 mm birch fins on the table saw.</p></div>
+        <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-fin-jig.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Birch fins held against the airframe by a brown 3D-printed alignment jig"></div><p class="cap">Fins held square in the printed alignment jig.</p></div>
+        <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-fillets.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Fin can masked with blue tape along each fin root for the epoxy fillets"></div><p class="cap">Masked for the epoxy fillets.</p></div>
         <div><div class="photo real" style="aspect-ratio:3/4"><img src="images/zafiro-build-primer.jpg" width="900" height="1200" loading="lazy" decoding="async" alt="The assembled rocket standing in gray primer against a white wall"></div><p class="cap">In primer, before the navy and silver.</p></div>
       </div>
       <div class="p-gallery flip">
-        <div><div class="photo real" style="aspect-ratio:2/3"><img src="images/zafiro-finished.jpg" width="900" height="1350" loading="lazy" decoding="async" alt="ZAFIRO I finished: navy body with the ZAFIRO livery, silver nose, white and teal fins, on a printed stand"></div><p class="cap">Finished: navy and silver, with the ZAFIRO livery.</p></div>
-        <div><div class="photo real" style="aspect-ratio:16/9"><video src="images/zafiro-nose-separation.mp4" poster="images/zafiro-nose-separation-still.jpg" width="960" height="540" autoplay muted loop playsinline preload="metadata" aria-label="Ground test: the ejection charge fires and pushes the nose cone off the airframe"></video></div><p class="cap">Nose cone separation test.</p></div>
+        <div><div class="photo real" style="aspect-ratio:2/3"><img src="images/zafiro-finished.webp" width="900" height="1350" loading="lazy" decoding="async" alt="ZAFIRO I finished: navy body with the ZAFIRO livery, silver nose, white and teal fins, on a printed stand"></div><p class="cap">Finished: navy and silver, with the ZAFIRO livery.</p></div>
+        <div><div class="photo real" style="aspect-ratio:16/9"><video src="images/zafiro-nose-separation.mp4" data-poster="images/zafiro-nose-separation-still.jpg" width="960" height="540" muted loop playsinline preload="none" aria-label="Ground test: the ejection charge fires and pushes the nose cone off the airframe"></video></div><p class="cap">Nose cone separation test.</p></div>
       </div>
       <div class="p-gallery three pending">
         <div><div class="photo wide" role="img" aria-label="Photo placeholder"></div><p class="cap">Printing the fin can parts. Photo coming.</p></div>
         <div><div class="photo tall" role="img" aria-label="Photo placeholder"></div><p class="cap">AV bay, assembled. Photo coming.</p></div>
       </div>
+      <div class="viewer">
+        <model-viewer id="zafiro3d" alt="Interactive 3D model of ZAFIRO I" camera-controls disable-zoom auto-rotate auto-rotate-delay="1500" rotation-per-second="18deg" shadow-intensity="0.6" exposure="1.05" camera-orbit="35deg 78deg 2.4m" min-camera-orbit="auto auto 1.2m" max-camera-orbit="auto auto 4m" interaction-prompt="none" loading="lazy" poster="images/zafiro-side.webp"></model-viewer>
+        <p class="cap"><span>Drag to turn.</span></p>
+      </div>
+      <p class="sub-h">Analysis</p>
+      <div class="p-gallery flip">
+        <div><div class="photo tall fit"><img src="images/zafiro-sled.webp" width="350" height="1135" loading="lazy" decoding="async" alt="Render of the printed avionics sled with the Blue Raven, battery, GPS antenna and bulkhead"></div><p class="cap">Printed AV sled: Blue Raven, battery and GPS.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1600/935"><picture><source srcset="images/zafiro-impact-concrete-peak.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-impact-concrete-peak-light.png" width="1600" height="935" loading="lazy" decoding="async" alt="Explicit Dynamics stress in the fin can at the peak of a concrete landing, red at the leading fin root"></picture></div><p class="cap">Tail-first landing on concrete at 4.9 m/s: 129 MPa at the fin root, above the 70 MPa birch limit (red).</p></div>
+      </div>
+      <div class="p-gallery one">
+        <div><div class="photo fit" style="aspect-ratio:1600/572"><picture><source srcset="images/zafiro-cfd-streamlines-8deg.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-cfd-streamlines-8deg-light.png" width="1600" height="572" loading="lazy" decoding="async" alt="CFD streamlines around ZAFIRO I at 8 degrees angle of attack, colored by velocity"></picture></div><p class="cap">Fluent streamlines at Mach 0.3, 8° angle of attack.</p></div>
+      </div>
+      <figure class="chart-fig">
+        <div class="chart" id="ch-orcfd" role="img" aria-label="Stability margin at Mach 0.3: OpenRocket 2.05 to 1.41 cal from 0 to 8 degrees, Fluent CFD 2.36 to 2.22 cal from 2 to 8 degrees"></div>
+        <p class="cap">CFD puts the center of pressure further aft, so OpenRocket is the conservative number.</p>
+      </figure>
+      <p class="sub-h">Flight simulation</p>
+      <figure class="chart-fig">
+        <div class="chart" id="ch-ascent" role="img" aria-label="OpenRocket ascent: altitude peaks at 3,122 ft at 13.1 s, vertical speed peaks at 578 ft/s, acceleration peaks at 16.9 g"></div>
+        <p class="cap">OpenRocket flight in 5 mph wind. Dashed lines: burnout, apogee, motor backup.</p>
+      </figure>
+      <details class="more">
+        <summary><span>More analysis</span><span>Sand landing, bulkhead, surface pressure, wind</span></summary>
+      <div class="p-gallery flip">
+        <div><div class="photo tall fit"><img src="images/zafiro-recovery-train.webp" width="309" height="1125" loading="lazy" decoding="async" alt="Render of the recovery train: parachute in its deployment bag, Nomex protector, swivel and quick links"></div><p class="cap">Recovery train: chute, Nomex, swivel and quick links.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1600/937"><picture><source srcset="images/zafiro-impact-sand-peak.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-impact-sand-peak-light.png" width="1600" height="937" loading="lazy" decoding="async" alt="Explicit Dynamics stress in the fin can at the peak of a sand landing, on the same 70 MPa scale"></picture></div><p class="cap">Same landing on sand: 79 MPa peak, still over the 70 MPa limit, so marginal.</p></div>
+      </div>
+      <div class="p-gallery one">
+        <div><div class="photo fit" style="aspect-ratio:1600/632"><picture><source srcset="images/zafiro-bulkhead-snatch.png" media="(prefers-color-scheme: dark)"><img src="images/zafiro-bulkhead-snatch-light.png" width="1600" height="632" loading="lazy" decoding="async" alt="Static structural von Mises stress on both faces of the printed AV bulkhead under a 260 lbf snatch load"></picture></div><p class="cap">AV bulkhead at a 260 lbf snatch load: 17.5 MPa, 2.9x on PETG.</p></div>
+      </div>
+      <div class="p-gallery one">
+        <div><div class="photo fit" style="aspect-ratio:1600/577"><picture><source srcset="images/zafiro-cfd-surface-cp-8deg.webp" media="(prefers-color-scheme: dark)"><img src="images/zafiro-cfd-surface-cp-8deg-light.webp" width="1600" height="577" loading="lazy" decoding="async" alt="CFD surface pressure coefficient on ZAFIRO I at 8 degrees angle of attack"></picture></div><p class="cap">Surface pressure at 8°. The fins move the center of pressure aft.</p></div>
+      </div>
+      <div class="p-gallery pair">
+        <figure class="chart-fig"><div class="chart" id="ch-wind-stab" role="img" aria-label="Rail exit stability falls from 2.12 cal in calm air to 1.10 cal at 20 mph wind"></div><p class="cap">Off-rail stability stays above 1 cal up to 20 mph.</p></figure>
+        <figure class="chart-fig"><div class="chart" id="ch-wind-drift" role="img" aria-label="Landing distance grows from 3 ft in calm air to 5,045 ft at 20 mph wind"></div><p class="cap">Drift: 1,269 ft at 5 mph, 5,045 ft at 20 mph.</p></figure>
+      </div>
+      </details>
       <p class="sub-h pending">Flight</p>
       <div class="p-gallery three pending">
         <div><div class="photo wide" role="img" aria-label="Photo placeholder"></div><p class="cap">On the pad. Photo coming.</p></div>
@@ -363,25 +397,19 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         </div>
         <p class="one">Dual-deploy recovery for the 2026-27 vehicle, with independent primary and backup altimeters.</p>
       </div>
-      <div class="photo fit" style="aspect-ratio:1400/1264;max-width:880px"><img src="images/draco-bay-faces.png" width="1400" height="1264" loading="lazy" decoding="async" alt="PDR render of the recovery bay sled from both faces, a Blue Raven 1 on one face and a Silicdyne Fluctus 2 on the other, between aluminum bulkheads with red eyebolts"></div>
-      <p class="cap">Recovery bay at PDR: Blue Raven 1 on one face, Fluctus 2 on the other, fully independent.</p>
-      <div class="p-body">
+      <div class="p-body lead">
         <div class="p-text">
-          <p>I joined Draco's Recovery team in August 2025 and now co-lead it: eight people on an 80 person NASA Student Launch team. For the 2026-27 rocket I calculated the main parachute's opening force (1,068 lbf), set a 2,136 lbf design load, checked the aluminum bulkheads with a Python FEA, sized the black powder charges and modeled the bay in Fusion 360.</p>
-          <p>Last season my recovery PCB flew on the competition flight, where we placed 11th of 32.</p>
+          <p>I joined Draco's Recovery team in August 2025 and now co-lead it: eight people on an 80 person NASA Student Launch team.</p>
         </div>
-        <div class="facts">
-          <div><span>Vehicle</span><b>80.7 in long, 5.54 in Blue Tube 2.0, AeroTech L1256WS, about 5,440 ft</b></div>
-          <div><span>Deployment</span><b>Drogue at apogee + 1 s, main at 600 ft AGL</b></div>
-          <div><span>Parachutes</span><b>15 in drogue, 96 in Iris Ultra Compact main, lands at about 15.6 ft/s</b></div>
-          <div><span>Altimeters</span><b>Featherweight Blue Raven 1, Silicdyne Fluctus 2 backup with GPS</b></div>
-          <div><span>Ejection</span><b>4F black powder, sized at 15 psi; backups 25% larger, at apogee + 2 s and 550 ft</b></div>
-          <div><span>Opening load</span><b>1,068 lbf, 2,136 lbf design load</b></div>
-          <div><span>Bulkheads</span><b>0.375 in 6061-T6, 257 MPa peak vs 276 MPa yield at design load</b></div>
-          <div><span>2025-26</span><b>4 flights, 4 recoveries, 11th of 32</b></div>
+        <div class="p-text">
+          <p>Last season my recovery PCB flew on the competition flight, where we placed 11th of 32.</p>
         </div>
       </div>
       <p class="sub-h">Subscale flight, Dec 6</p>
+      <div class="p-gallery flip">
+        <div><div class="photo real" style="aspect-ratio:4/5"><img src="images/draco-subscale-diego-pad.jpg" width="1000" height="1250" loading="lazy" decoding="async" alt="Diego standing next to the subscale rocket on the launch rail"></div><p class="cap">On the pad before the flight.</p></div>
+        <div><div class="photo real" style="aspect-ratio:6/5"><img src="images/draco-subscale-sled-prep.webp" width="1500" height="1250" loading="lazy" decoding="async" alt="Hands wiring the subscale avionics sled on a table, with the bulkhead, a Featherweight GPS receiver and tools around it"></div><p class="cap">Prepping the avionics sled at the field.</p></div>
+      </div>
       <div class="p-body">
         <div class="p-text">
           <p>Draco's first flight with black powder separation, and the first launch on my launch control system. Both altimeters fired and both chutes opened within about 0.5 s of their charges.</p>
@@ -397,27 +425,45 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         </div>
       </div>
       <div class="p-gallery four">
-        <div><div class="photo real" style="aspect-ratio:9/16"><video src="images/draco-subscale-takeoff.mp4" poster="images/draco-subscale-takeoff-still.jpg" width="720" height="1280" autoplay muted loop playsinline preload="metadata" aria-label="The subscale rocket leaving the rail in a cloud of motor smoke"></video></div><p class="cap">Liftoff.</p></div>
-        <div><div class="photo real" style="aspect-ratio:9/16"><video src="images/draco-subscale-landing.mp4" poster="images/draco-subscale-landing-still.jpg" width="720" height="1280" autoplay muted loop playsinline preload="metadata" aria-label="The subscale rocket descending under its main parachute"></video></div><p class="cap">Coming down under the main.</p></div>
+        <div><div class="photo real" style="aspect-ratio:9/16"><video src="images/draco-subscale-takeoff.mp4" data-poster="images/draco-subscale-takeoff-still.jpg" width="720" height="1280" muted loop playsinline preload="none" aria-label="The subscale rocket leaving the rail in a cloud of motor smoke"></video></div><p class="cap">Liftoff.</p></div>
+        <div><div class="photo real" style="aspect-ratio:9/16"><video src="images/draco-subscale-landing.mp4" data-poster="images/draco-subscale-landing-still.webp" width="720" height="1280" muted loop playsinline preload="none" aria-label="The subscale rocket descending under its main parachute"></video></div><p class="cap">Coming down under the main.</p></div>
         <div><div class="photo fit" style="aspect-ratio:9/16"><img src="images/draco-subscale-sled-front.webp" width="560" height="1052" loading="lazy" decoding="async" alt="Subscale avionics sled, primary side: Blue Raven, WAGO connectors, two switches and two LiPo batteries"></div><p class="cap">Sled, primary side: Blue Raven.</p></div>
         <div><div class="photo fit" style="aspect-ratio:9/16"><img src="images/draco-subscale-sled-back.webp" width="560" height="1421" loading="lazy" decoding="async" alt="Subscale avionics sled, backup side: EasyMini altimeter"></div><p class="cap">Backup side: EasyMini.</p></div>
       </div>
-      <div class="p-gallery flip">
-        <div><div class="photo real" style="aspect-ratio:4/5"><img src="images/draco-subscale-diego-pad.jpg" width="1000" height="1250" loading="lazy" decoding="async" alt="Diego standing next to the subscale rocket on the launch rail"></div><p class="cap">On the pad before the flight.</p></div>
-        <div><div class="photo real" style="aspect-ratio:6/5"><img src="images/draco-subscale-sled-prep.jpg" width="1500" height="1250" loading="lazy" decoding="async" alt="Hands wiring the subscale avionics sled on a table, with the bulkhead, a Featherweight GPS receiver and tools around it"></div><p class="cap">Prepping the avionics sled at the field.</p></div>
-      </div>
       <div class="p-gallery pair">
-        <div><div class="photo real" style="aspect-ratio:3/2"><img src="images/draco-subscale-bay-closeout.jpg" width="1600" height="1060" loading="lazy" decoding="async" alt="Closing up the subscale avionics bay with pliers"></div><p class="cap">Closing up the bay.</p></div>
+        <div><div class="photo real" style="aspect-ratio:3/2"><img src="images/draco-subscale-bay-closeout.webp" width="1600" height="1060" loading="lazy" decoding="async" alt="Closing up the subscale avionics bay with pliers"></div><p class="cap">Closing up the bay.</p></div>
         <div><div class="photo real" style="aspect-ratio:3/2"><img src="images/draco-subscale-team.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="The Draco team in the field after the subscale flight, holding the recovered rocket sections"></div><p class="cap">The team after recovery.</p></div>
       </div>
+      <p class="sub-h">Full-scale design</p>
+      <div class="p-body">
+        <div class="p-text">
+          <p>For the 2026-27 rocket I calculated the main parachute's opening force (1,068 lbf), set a 2,136 lbf design load, checked the aluminum bulkheads with a Python FEA, sized the black powder charges and modeled the bay in Fusion 360.</p>
+        </div>
+        <div class="facts">
+          <div><span>Vehicle</span><b>80.7 in long, 5.54 in Blue Tube 2.0, AeroTech L1256WS, about 5,440 ft</b></div>
+          <div><span>Deployment</span><b>Drogue at apogee + 1 s, main at 600 ft AGL</b></div>
+          <div><span>Parachutes</span><b>15 in drogue, 96 in Iris Ultra Compact main, lands at about 15.6 ft/s</b></div>
+          <div><span>Altimeters</span><b>Featherweight Blue Raven 1, Silicdyne Fluctus 2 backup with GPS</b></div>
+          <div><span>Ejection</span><b>4F black powder, sized at 15 psi; backups 25% larger, at apogee + 2 s and 550 ft</b></div>
+          <div><span>Opening load</span><b>1,068 lbf, 2,136 lbf design load</b></div>
+          <div><span>Bulkheads</span><b>0.375 in 6061-T6, 257 MPa peak vs 276 MPa yield at design load</b></div>
+          <div><span>2025-26</span><b>4 flights, 4 recoveries, 11th of 32</b></div>
+        </div>
+      </div>
+      <div class="p-gallery one">
+        <div><div class="photo fit" style="aspect-ratio:1400/1264;max-width:880px"><img src="images/draco-bay-faces.webp" width="1400" height="1264" loading="lazy" decoding="async" alt="PDR render of the recovery bay sled from both faces, a Blue Raven 1 on one face and a Silicdyne Fluctus 2 on the other, between aluminum bulkheads with red eyebolts"></div><p class="cap">Recovery bay at PDR: Blue Raven 1 on one face, Fluctus 2 on the other, fully independent.</p></div>
+      </div>
       <div class="p-gallery flip">
-        <div><div class="photo fit lim" style="aspect-ratio:700/1442;max-height:640px"><img src="images/draco-bay-iso.png" width="700" height="1442" loading="lazy" decoding="async" alt="Render of the assembled recovery bay from above, aluminum bulkhead with a forged eyebolt and threaded rods"></div><p class="cap">Assembled bay: aluminum bulkheads and forged eyebolts.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:1000/854"><picture><source srcset="images/draco-bulkhead-fea.png" media="(prefers-color-scheme: dark)"><img src="images/draco-bulkhead-fea-light.png" width="1000" height="854" loading="lazy" decoding="async" alt="Von Mises stress map of the aluminum bulkhead, highest at the central eyebolt hole"></picture></div><p class="cap">Bulkhead at the 2,136 lbf design load: 257 MPa peak vs 276 MPa yield.</p></div>
+        <div><div class="photo fit lim" style="aspect-ratio:700/1442;max-height:640px"><img src="images/draco-bay-iso.webp" width="700" height="1442" loading="lazy" decoding="async" alt="Render of the assembled recovery bay from above, aluminum bulkhead with a forged eyebolt and threaded rods"></div><p class="cap">Assembled bay: aluminum bulkheads and forged eyebolts.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1000/854"><picture><source srcset="images/draco-bulkhead-fea.webp" media="(prefers-color-scheme: dark)"><img src="images/draco-bulkhead-fea-light.webp" width="1000" height="854" loading="lazy" decoding="async" alt="Von Mises stress map of the aluminum bulkhead, highest at the central eyebolt hole"></picture></div><p class="cap">Bulkhead at the 2,136 lbf design load: 257 MPa peak vs 276 MPa yield.</p></div>
       </div>
+      <details class="more">
+        <summary><span>Wiring schematics</span><span>Blue Raven 1 and Fluctus 2</span></summary>
       <div class="p-gallery one schem">
-        <div><div class="photo fit" style="aspect-ratio:1400/528"><picture><source srcset="images/draco-schematic-blueraven.png" media="(prefers-color-scheme: dark)"><img src="images/draco-schematic-blueraven-light.png" width="1400" height="528" loading="lazy" decoding="async" alt="Wiring schematic of the Blue Raven 1 primary altimeter: 1S LiPo, pull-pin switch B, drogue and main primary e-matches"></picture></div><p class="cap">Primary: Blue Raven 1.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:1400/449"><picture><source srcset="images/draco-schematic-fluctus.png" media="(prefers-color-scheme: dark)"><img src="images/draco-schematic-fluctus-light.png" width="1400" height="449" loading="lazy" decoding="async" alt="Wiring schematic of the Fluctus 2 backup altimeter: 2S LiPo, pull-pin switch A, drogue and main backup e-matches"></picture></div><p class="cap">Backup: Fluctus 2, with its own battery, switch side and charges.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1400/528"><picture><source srcset="images/draco-schematic-blueraven.webp" media="(prefers-color-scheme: dark)"><img src="images/draco-schematic-blueraven-light.webp" width="1400" height="528" loading="lazy" decoding="async" alt="Wiring schematic of the Blue Raven 1 primary altimeter: 1S LiPo, pull-pin switch B, drogue and main primary e-matches"></picture></div><p class="cap">Primary: Blue Raven 1.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1400/449"><picture><source srcset="images/draco-schematic-fluctus.webp" media="(prefers-color-scheme: dark)"><img src="images/draco-schematic-fluctus-light.webp" width="1400" height="449" loading="lazy" decoding="async" alt="Wiring schematic of the Fluctus 2 backup altimeter: 2S LiPo, pull-pin switch A, drogue and main backup e-matches"></picture></div><p class="cap">Backup: Fluctus 2, with its own battery, switch side and charges.</p></div>
       </div>
+      </details>
     </article>
 
     <article class="project" id="launch">
@@ -429,7 +475,7 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         </div>
         <p class="one">A pad box at the rail and a handheld controller at the launch tent, 500 ft apart.</p>
       </div>
-      <div class="photo real" style="aspect-ratio:1600/1104"><img src="images/launch-system-built.jpg" width="1600" height="1104" loading="lazy" decoding="async" alt="The two built units on a wooden table: a white-faced DRACO pad box with an ON/OFF toggle and LIVE light, and a black handheld with a key, a covered ARM switch and a FIRE button"></div>
+      <div class="photo real" style="aspect-ratio:1600/1104"><img src="images/launch-system-built.webp" width="1600" height="1104" loading="lazy" decoding="async" alt="The two built units on a wooden table: a white-faced DRACO pad box with an ON/OFF toggle and LIVE light, and a black handheld with a key, a covered ARM switch and a FIRE button"></div>
       <p class="cap">Pad box and handheld, as built.</p>
       <div class="p-body">
         <div class="p-text">
@@ -448,14 +494,17 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         </div>
       </div>
       <div class="p-gallery pair">
-        <div><div class="photo fit" style="aspect-ratio:7/6"><img src="images/launch-padbox-cad.png" width="778" height="640" loading="lazy" decoding="async" alt="Fusion 360 render of the pad box: black enclosure with a white faceplate, ON/OFF toggle, LIVE light and DRACO PAD BOX label"></div><p class="cap">Pad box in Fusion 360.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:7/6"><img src="images/launch-handheld-cad.png" width="840" height="756" loading="lazy" decoding="async" alt="Fusion 360 render of the handheld controller: key switch, red ARM cover, FIRE button and ON, ARMED and CONT lights"></div><p class="cap">Handheld in Fusion 360. The built one has a black faceplate.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:7/6"><img src="images/launch-padbox-cad.webp" width="778" height="640" loading="lazy" decoding="async" alt="Fusion 360 render of the pad box: black enclosure with a white faceplate, ON/OFF toggle, LIVE light and DRACO PAD BOX label"></div><p class="cap">Pad box in Fusion 360.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:7/6"><img src="images/launch-handheld-cad.webp" width="840" height="756" loading="lazy" decoding="async" alt="Fusion 360 render of the handheld controller: key switch, red ARM cover, FIRE button and ON, ARMED and CONT lights"></div><p class="cap">Handheld in Fusion 360. The built one has a black faceplate.</p></div>
       </div>
       <p class="cap note">The first reverse-polarity diode burned out behind a 10 A fuse. I dropped the fuse to 2 A so it opens before the diode fails.</p>
+      <details class="more">
+        <summary><span>Schematics</span><span>Pad box and handheld</span></summary>
       <div class="p-gallery one schem">
-        <div><div class="photo fit" style="aspect-ratio:2000/1133"><a href="images/launch-sch-padbox-light.png" target="_blank" rel="noopener" aria-label="Open the full-size schematic"><picture><source srcset="images/launch-sch-padbox.png" media="(prefers-color-scheme: dark)"><img src="images/launch-sch-padbox-light.png" width="2000" height="1133" loading="lazy" decoding="async" alt="Pad box schematic: 12 V SLA battery, 2 A fuse, 1N5408 diode, ARM switch with lamp, LIVE light, relay K1 with both poles in series to the igniter, flyback diode, 4-pin connector to the cable"></picture></a></div><p class="cap">Pad box schematic. Tap to open full size.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:2000/1264"><a href="images/launch-sch-handheld-light.png" target="_blank" rel="noopener" aria-label="Open the full-size schematic"><picture><source srcset="images/launch-sch-handheld.png" media="(prefers-color-scheme: dark)"><img src="images/launch-sch-handheld-light.png" width="2000" height="1264" loading="lazy" decoding="async" alt="Handheld schematic: key switch, ARM switch, momentary FIRE button, ON, ARMED and CONT lamps, 2.2 kilohm resistor limiting continuity current to about 5 mA"></picture></a></div><p class="cap">Handheld schematic. The CONT light runs about 5 mA through the igniter, well below its no-fire current.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:2000/1133"><a href="images/launch-sch-padbox-light.png" target="_blank" rel="noopener" aria-label="Open the full-size schematic"><picture><source srcset="images/launch-sch-padbox.webp" media="(prefers-color-scheme: dark)"><img src="images/launch-sch-padbox-light.webp" width="2000" height="1133" loading="lazy" decoding="async" alt="Pad box schematic: 12 V SLA battery, 2 A fuse, 1N5408 diode, ARM switch with lamp, LIVE light, relay K1 with both poles in series to the igniter, flyback diode, 4-pin connector to the cable"></picture></a></div><p class="cap">Pad box schematic. Tap to open full size.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:2000/1264"><a href="images/launch-sch-handheld-light.png" target="_blank" rel="noopener" aria-label="Open the full-size schematic"><picture><source srcset="images/launch-sch-handheld.webp" media="(prefers-color-scheme: dark)"><img src="images/launch-sch-handheld-light.webp" width="2000" height="1264" loading="lazy" decoding="async" alt="Handheld schematic: key switch, ARM switch, momentary FIRE button, ON, ARMED and CONT lamps, 2.2 kilohm resistor limiting continuity current to about 5 mA"></picture></a></div><p class="cap">Handheld schematic. The CONT light runs about 5 mA through the igniter, well below its no-fire current.</p></div>
       </div>
+      </details>
     </article>
 
     <article class="project" id="stand">
@@ -471,7 +520,7 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
       <p class="cap pending">The finished stand. Photo coming.</p>
       <div class="p-body">
         <div class="p-text">
-          <p>My laptop runs hot, so I built a stand that pushes air into its intake. v1 is printed and in use. For v2 I sealed the space under the laptop and ran CFD on it before printing anything.</p>
+          <p>My laptop runs hot, so I built a stand that pushes air into its intake. v1 is printed and in use: 20°F (11°C) cooler on average than with no stand, same Cinebench load. For v2 I sealed the space under the laptop and ran CFD on it before printing anything.</p>
         </div>
         <div class="facts">
           <div><span>CAD</span><b>Fusion 360</b></div>
@@ -479,25 +528,12 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
           <div><span>Fans</span><b>2x Arctic P12 Pro PST, 120 mm</b></div>
           <div><span>Parts</span><b>3D printed</b></div>
           <div><span>Control</span><b>XIAO ESP32-C3, Arduino IDE</b></div>
-          <div><span>Result</span><b>+35% laptop airflow in CFD, 20 to 26.9 CFM</b></div>
+          <div><span>v2 result</span><b>+35% laptop airflow in CFD, 20 to 26.9 CFM</b></div>
         </div>
       </div>
       <div class="p-gallery">
-        <div><div class="photo fit" style="aspect-ratio:1400/779"><img src="images/stand-cad.png" width="1400" height="779" loading="lazy" decoding="async" alt="Fusion 360 render of the stand: sealed plenum with two 120 mm fans, gasket, folding rear legs and an orange controller box with a knob and screen"></div><p class="cap">Fusion 360 model: two 120 mm fans in a sealed plenum.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1400/779"><img src="images/stand-cad.webp" width="1400" height="779" loading="lazy" decoding="async" alt="Fusion 360 render of the stand: sealed plenum with two 120 mm fans, gasket, folding rear legs and an orange controller box with a knob and screen"></div><p class="cap">Fusion 360 model: two 120 mm fans in a sealed plenum.</p></div>
         <div><div class="photo fit" style="aspect-ratio:1200/675"><picture><source srcset="images/stand-airflow-pulse-still.png" media="(prefers-reduced-motion: reduce)"><img src="images/stand-airflow-pulse.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Animated CFD pathlines: air from the two stand fans pulsing through the sealed plenum into the laptop intake"></picture></div><p class="cap">Fan air pulsing through the plenum into the laptop intake.</p></div>
-      </div>
-      <p class="sub-h">CFD</p>
-      <div class="p-gallery one">
-        <div><div class="photo fit" style="aspect-ratio:1400/591"><img src="images/stand-plenum-velocity.png" width="1400" height="591" loading="lazy" decoding="async" alt="Top view of air speed inside the sealed plenum, two fan jets feeding the laptop intake grille"></div><div class="legend"><span>0</span><i></i><span>4 m/s</span></div><p class="cap">Inside the plenum at full fan speed: about 52 Pa under the intake.</p></div>
-      </div>
-      <div class="p-gallery pair">
-        <div><div class="photo fit" style="aspect-ratio:1000/377"><img src="images/stand-side-flat.png" width="1000" height="377" loading="lazy" decoding="async" alt="Side cut through fan 1 with the stand flat, colored by air speed"></div><p class="cap">Flat: 26.9 CFM.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:1000/378"><img src="images/stand-side-20deg.png" width="1000" height="378" loading="lazy" decoding="async" alt="Side cut through fan 1 with the stand at its maximum 19.9 degree tilt, colored by air speed"></div><p class="cap">Full 19.9° tilt: 27.2 CFM.</p></div>
-      </div>
-      <p class="cap">Tilt changes airflow by under 1%.</p>
-      <div class="p-gallery">
-        <div><div class="photo fit" style="aspect-ratio:1200/453"><img src="images/stand-exhaust-temperature.png" width="1200" height="453" loading="lazy" decoding="async" alt="Side cut through the laptop rear exhaust colored by temperature, hot air leaving behind the laptop"></div><div class="legend temp"><span>25</span><i></i><span>42 °C</span></div><p class="cap">Hot exhaust leaves behind the laptop; the intake stays at 25.2 °C.</p></div>
-        <div><div class="photo fit" style="aspect-ratio:800/476"><picture><source srcset="images/stand-sweep-velocity-still.png" media="(prefers-reduced-motion: reduce)"><img src="images/stand-sweep-velocity.webp" width="800" height="476" loading="lazy" decoding="async" alt="Animated horizontal slice sweeping up through the stand, colored by air speed"></picture></div><p class="cap">Air speed, slice by slice through the stand.</p></div>
       </div>
       <div class="bars" role="table" aria-label="Laptop intake airflow by case">
         <p class="bars-h">Laptop intake airflow</p>
@@ -509,6 +545,21 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
         <div class="bar on" role="row"><span role="cell">Fans 100%, 19.9° tilt</span><span class="track"><i style="width:90.7%"></i></span><b role="cell">27.2 CFM</b></div>
       </div>
       <p class="cap note">Ansys Fluent Student, 0.85M cells. The laptop is a simplified box, so these numbers compare designs. * Earlier grille model.</p>
+      <details class="more">
+        <summary><span>More CFD</span><span>Plenum, tilt, exhaust, air speed</span></summary>
+      <div class="p-gallery one">
+        <div><div class="photo fit" style="aspect-ratio:1400/591"><img src="images/stand-plenum-velocity.webp" width="1400" height="591" loading="lazy" decoding="async" alt="Top view of air speed inside the sealed plenum, two fan jets feeding the laptop intake grille"></div><div class="legend"><span>0</span><i></i><span>4 m/s</span></div><p class="cap">Inside the plenum at full fan speed: about 52 Pa under the intake.</p></div>
+      </div>
+      <div class="p-gallery pair">
+        <div><div class="photo fit" style="aspect-ratio:1000/377"><img src="images/stand-side-flat.webp" width="1000" height="377" loading="lazy" decoding="async" alt="Side cut through fan 1 with the stand flat, colored by air speed"></div><p class="cap">Flat: 26.9 CFM.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:1000/378"><img src="images/stand-side-20deg.webp" width="1000" height="378" loading="lazy" decoding="async" alt="Side cut through fan 1 with the stand at its maximum 19.9 degree tilt, colored by air speed"></div><p class="cap">Full 19.9° tilt: 27.2 CFM.</p></div>
+      </div>
+      <p class="cap">Tilt changes airflow by about 1%.</p>
+      <div class="p-gallery">
+        <div><div class="photo fit" style="aspect-ratio:1200/453"><img src="images/stand-exhaust-temperature.webp" width="1200" height="453" loading="lazy" decoding="async" alt="Side cut through the laptop rear exhaust colored by temperature, hot air leaving behind the laptop"></div><div class="legend temp"><span>25</span><i></i><span>42 °C</span></div><p class="cap">Hot exhaust leaves behind the laptop; the intake stays at 25.2 °C.</p></div>
+        <div><div class="photo fit" style="aspect-ratio:800/476"><picture><source srcset="images/stand-sweep-velocity-still.png" media="(prefers-reduced-motion: reduce)"><img src="images/stand-sweep-velocity.webp" width="800" height="476" loading="lazy" decoding="async" alt="Animated horizontal slice sweeping up through the stand, colored by air speed"></picture></div><p class="cap">Air speed, slice by slice through the stand.</p></div>
+      </div>
+      </details>
     </article>
   </section>
 
@@ -526,6 +577,8 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
     <h2>Contact</h2>
     <div class="links">
       <a href="mailto:diego.reveron@upr.edu">diego.reveron@upr.edu</a>
+      <a href="resume/Diego-Reveron-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <a href="https://www.linkedin.com/in/diego-reveron-3753a5369" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/dreveron10" target="_blank" rel="noopener">GitHub</a>
     </div>
   </section>
@@ -533,26 +586,41 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
 </div>
 
 <script>
-(async () => {
+/* Heavy media waits until it is close to the screen: the 3D model, its viewer and the videos. */
+(() => {
+  const near = (el, margin, fn) => {
+    if (!("IntersectionObserver" in window)) return fn();
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { io.disconnect(); fn(); } }, {rootMargin: margin});
+    io.observe(el);
+  };
+
   const mv = document.getElementById("zafiro3d");
-  if (!mv) return;
-  const toBlobUrl = (bytes) => URL.createObjectURL(new Blob([bytes], {type: "model/gltf-binary"}));
-  try {
-    const r = await fetch("models/zafiro-i.glb");
-    const ct = r.headers.get("content-type") || "";
-    if (r.ok && !ct.includes("text/html")) { mv.src = toBlobUrl(await r.arrayBuffer()); return; }
-    throw new Error("glb not served");
-  } catch (e) {
-    const s = document.createElement("script");
-    s.src = "models/zafiro-i.glb.js";
-    s.onload = () => {
-      const bin = atob(window.ZAFIRO_GLB_B64 || "");
-      const bytes = new Uint8Array(bin.length);
-      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-      mv.src = toBlobUrl(bytes);
-    };
-    document.head.appendChild(s);
-  }
+  const toBlobUrl = bytes => URL.createObjectURL(new Blob([bytes], {type: "model/gltf-binary"}));
+  if (mv) near(mv, "1000px 0px", async () => {
+    const lib = document.createElement("script");
+    lib.type = "module";
+    lib.src = "https://unpkg.com/@google/model-viewer@3.5.0/dist/model-viewer.min.js";
+    document.head.appendChild(lib);
+    try {
+      const r = await fetch("models/zafiro-i-web.glb");
+      const ct = r.headers.get("content-type") || "";
+      if (!r.ok || ct.includes("text/html")) throw new Error("glb not served");
+      mv.src = toBlobUrl(await r.arrayBuffer());
+    } catch (e) {
+      const s = document.createElement("script");
+      s.src = "models/zafiro-i-web.glb.js";
+      s.onload = () => mv.src = toBlobUrl(Uint8Array.from(atob(window.ZAFIRO_GLB_B64 || ""), c => c.charCodeAt(0)));
+      document.head.appendChild(s);
+    }
+  });
+
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll("video[data-poster]").forEach(v => {
+    v.muted = true;
+    near(v, "600px 0px", () => { v.poster = v.dataset.poster; });
+    if (still || !("IntersectionObserver" in window)) { v.controls = true; return; }
+    new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) v.play().catch(() => { v.controls = true; }); else v.pause(); }), {threshold: 0.2}).observe(v);
+  });
 })();
 </script>
 
@@ -638,12 +706,9 @@ model-viewer{display:block;width:100%;height:clamp(420px,70vh,680px);touch-actio
   draw();
   let lastW = 0, raf = 0;
   new ResizeObserver(() => { const w = (document.getElementById("ch-ascent")||{}).clientWidth || 0; if (w === lastW) return; lastW = w; cancelAnimationFrame(raf); raf = requestAnimationFrame(draw); }).observe(document.getElementById("ch-ascent"));
+  document.querySelectorAll("details.more").forEach(d => d.addEventListener("toggle", draw));
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(draw);
 })();
-</script>
-
-<script>
-(() => { try { if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelectorAll('video[autoplay]').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; }); } catch (e) {} })();
 </script>
 </body>
 </html>
